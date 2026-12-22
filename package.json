@@ -1,6 +1,6 @@
 {
   "name": "gladys-webrtccamera",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Gladys Assistant external integration for WebRTC cameras served by go2rtc.",
   "type": "module",
